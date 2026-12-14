@@ -2,8 +2,6 @@
 !/.gitignore
 !/Makefile
 !/README.md
-!/DIRECTOR.md
-!/PROCESS.md
 !/src/
 /src/*
 !/src/*.py
@@ -22,4 +20,16 @@
 !/docs/frames/
 /docs/frames/*
 !/docs/frames/*.jpg
+!/shanhe-flight/
+/shanhe-flight/*
+!/shanhe-flight/Makefile
+!/shanhe-flight/film/
+/shanhe-flight/film/*
+!/shanhe-flight/film/*.py
+!/shanhe-flight/film/*.cpp
+!/shanhe-flight/film/*.h
+!/shanhe-flight/film/*.hpp
+!/shanhe-flight/film/*.mm
+!/shanhe-flight/film/*.metal
+!/shanhe-flight/film/*.sh
 **/.DS_Store
